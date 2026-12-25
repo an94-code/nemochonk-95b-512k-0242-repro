@@ -1,0 +1,13 @@
+[20:23:23] CMD: D:\DSH\strata-0.2.42-10670-build\ncx.exe serve --model E:\MO-冷仓\02-模型\_nemochonk-abiray-20261225\NemoChonk-Nano-95B-A7B-Preview-Uncensored-GSQ-RCO-IQ3_XXS.gguf --ctx 32768 --gpus 1 --peer-device 1 --peer-pool --kv q4_0 --ram-gib 8.2
+[20:25:04] OUT: INFO engine=ncx-serve-0 arch=nemochonk backend=cuda gpus=1 blocks=44 vocab=262144 chunk=1024 vram_experts=2663/14336 expert_slots=2663 experts=14336 expert_cache_mib=0 mtp=0 images=0 prefix_cache=1 conversation_cache_mib=0 conversation_cache_slots=0
+[20:25:04] READY in 100.7s
+[20:25:04] Q1 (18 ids): What is 17 + 25? Reply with just the number.
+[20:25:05] Q1 DONE=DONE 22 18 566.42 514.99 stop 0 0 0 709 882 0 0
+[20:25:05] Q1 GEN_TEXT=[THINK]IĠneedĠrespondĠjustĠnumber.Ġ17+25=42.ĠShouldĠhaveĠnoĠextra.[/THINK]42</s>
+[20:25:05] Q2 (18 ids): Name the capital city of France. Reply with just the city name.
+[20:25:06] Q2 DONE=DONE 23 18 138.05 534.18 stop 0 0 0 766 988 0 0
+[20:25:06] Q2 GEN_TEXT=[THINK]IĠneedĠrespondĠjustĠcityĠname.ĠCapitalĠFranceĠParis.ĠShouldĠhaveĠnoĠextra.ĠEnsureĠexact.[/THINK]Paris</s>
+[20:25:06] Q3 (27 ids): In the sentence 'The cat sat on the mat', what animal is on the mat? Reply with one word.
+[20:25:07] Q3 DONE=DONE 39 27 158.34 926.39 stop 0 0 0 831 1000 0 0
+[20:25:07] Q3 GEN_TEXT=[THINK]IĠneedĠrespondĠoneĠword.ĠSentenceĠTheĠcatĠsatĠonĠtheĠmat.ĠAnimalĠonĠmatĠcat.ĠI'llĠrespondĠ"cat"ĠperhapsĠcapital?ĠOneĠword.ĠEnsureĠnoĠextra.[/THINK]cat</s>
+[20:25:09] EXIT rc=0 total=105.2s

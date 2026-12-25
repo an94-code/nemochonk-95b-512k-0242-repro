@@ -1,0 +1,14 @@
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=32768, kv=q4_0 from --kv)
+[ncx] GGUF opened: 40 blocks (28 MoE x 512 experts = 30.49 GiB packed experts, routing prior: Strata 28x512)
+[ncx] Section 1 (0.00 GiB) read sequentially in 0.0s
+[ncx] ARCH NVIDIA GeForce RTX 4080 Laptop GPU: sm_89, 58 SMs, L2 48 MiB, VRAM 12.0 GiB (discrete) -> class Ada, table: RTX 4090/4070 Ti (Ada): dp4a experts + Adaptive MTP (all-512 on >=22 GiB, 32K 2b proxy, dual-stream CUDA graph, depth 1-5) | w1 rows/warp 4, w2 passes 4, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 2.56 + state 0.03 (kv_max 0.13 elastic) + scratch 1.25 + experts 6.59 (pool 2617) = 11.21 GiB of budget 11.58 GiB
+[ncx] trunk uploaded: 2.85 GiB in 2.0s
+[ncx] host link 24.0 GB/s (pinned H2D): CPU experts to be timed against the copy path (off at >= 18 GB/s)
+[ncx] CPU experts: 16 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 3 misses
+[ncx] CPU expert timing: 1 job 68 us, 3 jobs 154 us vs 3 slab copies 252 us (5.8 MiB at 24.0 GB/s): split cpu_max_pinned=4 cpu_max_pageable=4
+[ncx] split miss policy: cpu_max_pinned=4 cpu_max_pageable=4 async_promo=on promo_budget=2 admit_margin=1.00
+[ncx] experts: PEER-POOL (host-staged), GPU1 19.50 GiB (9215 experts) + GPU0 POOL 5.33 GiB (2340 hot + 128 scratch, elastic VMM) + pinned RAM 8.20 GiB + pageable RAM 2.80 GiB
+[ncx] READY: trunk 2.85 GiB + experts 5.33 GiB (pool) + state 0.03 GiB; GPU used 10.84 GiB of 11.99 GiB (plan 11.21 GiB, delta -373 MiB); load 100.9s
+[ncx] serve: speculative decode off (experts in VRAM 81%, expected hit mass 99%)
+[kv] pos 30720: mapped 0.156 GiB of 0.16 GiB reserved; device used 11.00 GiB

@@ -1,0 +1,29 @@
+ENV P2_MTP=0 P2_KV=q4_0 P2_EXTRA_ARGS= NCX_PAGEABLE_RAM_GIB=4.0 NCX_IQ_TC75=1 NCX_ELASTIC_KV=(auto) EXE=D:\DSH\strata-0.2.42-10670-build\ncx.exe
+[22:48:45] CMD: D:\DSH\strata-0.2.42-10670-build\ncx.exe serve --model E:\MO-冷仓\02-模型\_nemochonk-abiray-20261225\NemoChonk-Nano-95B-A7B-Preview-Uncensored-GSQ-RCO-IQ3_XXS.gguf --ctx 32768 --gpus 1 --peer-device 1 --peer-pool --kv q4_0 --ram-gib 8.2 --spec 0
+[22:48:47] waiting ready... 2s
+[22:49:17] waiting ready... 32s
+[22:49:47] waiting ready... 62s
+[22:50:17] waiting ready... 92s
+[22:50:26] OUT: INFO engine=ncx-serve-0 arch=nemochonk backend=cuda gpus=1 blocks=44 vocab=262144 chunk=2048 vram_experts=2468/14336 expert_slots=2468 experts=14336 expert_cache_mib=0 mtp=0 images=0 prefix_cache=1 conversation_cache_mib=0 conversation_cache_slots=0
+[22:50:26] OUT: READY 32768 stop hold
+[22:50:26] READY in 101.1s
+[22:50:26] SEND GEN 128 <30720 ids>
+[22:50:28] OUT: PP 2048 30720 2010.80 1018.50
+[22:50:30] OUT: PP 4096 30720 3834.98 1068.06
+[22:50:32] OUT: PP 6144 30720 5559.06 1105.22
+[22:50:33] OUT: PP 8192 30720 7376.72 1110.52
+[22:50:35] OUT: PP 10240 30720 9101.59 1125.08
+[22:50:37] OUT: PP 12288 30720 10931.21 1124.12
+[22:50:39] OUT: PP 14336 30720 12667.02 1131.76
+[22:50:40] OUT: PP 16384 30720 14497.95 1130.09
+[22:50:42] OUT: PP 18432 30720 16251.92 1134.14
+[22:50:44] OUT: PP 20480 30720 18104.05 1131.24
+[22:50:46] OUT: PP 22528 30720 19866.17 1133.99
+[22:50:48] OUT: PP 24576 30720 21726.37 1131.16
+[22:50:49] OUT: PP 26624 30720 23489.66 1133.43
+[22:50:51] OUT: PP 28672 30720 25347.58 1131.15
+[22:50:53] OUT: PP 30720 30720 27121.57 1132.68
+[22:50:56] OUT: DONE 128 30720 27121.59 3178.67 length 0 0 0 15602 29344 0 0
+[22:50:56] RESULT pp=1132.68 tok/s prompt=30720 pp_ms=27121.6 tg=40.27 tok/s gen=128 finish=length wall=30.4s hits/looks=15602/29344(53.2%) text_head='[THINK]IĠneedĠrespondĠtoĠuser.ĠUserĠpastedĠenormousĠrepeatedĠsentenceĠ"TheĠquickĠbrownĠfoxĠjumpsĠoverĠtheĠlazyĠdog."ĠmanyĠtimes,ĠnoĠexplicitĠquestion.ĠShouldĠde'
+{"pp": 1132.6769558864357, "prompt": 30720, "pp_ms": 27121.59, "tg": 40.26841414805563, "gen": 128, "finish": "length", "hits": 15602, "looks": 29344, "wall": 30.362280130386353}
+[22:50:58] EXIT rc=0 total=133.1s
