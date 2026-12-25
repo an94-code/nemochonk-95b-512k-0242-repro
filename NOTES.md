@@ -10,7 +10,7 @@
 4. **MTP depth 4/6 全平**：dcut 0.22 让 draft 链早停，depth 上限不 binding；不用试 7。
 5. **dcut 0.18/0.15 全平**：0.22 默认已够。
 6. **MTP_WINDOW 16384 无益**：tg 39.24 vs 41.30（−5.0%）、acc −2.9 点 ⇒ 留 8192。
-7. **MTP_TOPK=8**：tg 42.95 vs 41.30（**+4.0%**，<5% 闸）、acc 57.1%、pp 不损；是否 adopt 看复跑（`DATA.md` §二）。
+7. **MTP_TOPK=8 不复现**：r1 tg 42.95（+4.0%）、r2 tg 41.80（+1.2%，回 41–42）⇒ 按 5% 闸不取；topk 留 6。
 8. **CPU miss policy 全平**：`CPU_MAX_PINNED=8`、`CPU_MAX_PAGEABLE=8` 均逐字同（993.27/41.36/54.0 与 992.16/41.51/54.0）；`ASYNC_PROMO`／`ADMIT_MARGIN` 风险高没碰。
 9. **KV 轴**：`--kv q8_0` 与 `NCX_ELASTIC_KV=0` 都不赢（pp −1.5% 左右、hit 掉 11–14 点）；`--kv bf16` 32K 就 −0.1%。**ncx 没有 int8 KV、没有 `--kv-resident`**（那是 qwen4 control/engine 的旗标）。
 10. **#11523 cache bias 不复现**：0.02／0.04／0.06 的 tg 39.75／39.94／38.59 对基线 39.36–39.84，hit 48.0% 不动；32K 短题 3/3 逐字同（reasoning 也同）。不 adopt。
